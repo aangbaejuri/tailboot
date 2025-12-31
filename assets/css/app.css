@@ -1,0 +1,23 @@
+@import "tailwindcss/base";
+@import "./base/_variables.css";
+@import "./base/_base.css";
+
+@import "tailwindcss/components";
+@import "./layout/_layout.css";
+@import "./layout/_grid.css";
+@import "./components/core/_buttons.css";
+@import "./components/core/_forms.css";
+@import "./components/core/_card.css";
+@import "./components/core/_modal.css";
+@import "./components/core/_alert.css";
+@import "./layout/_offcanvas.css";
+@import "./components/core/_toast.css";
+@import "./components/core/_dropdown.css";
+@import "./components/core/_tooltip.css";
+@import "./components/core/_navs.css";
+@import "./components/index.css";
+@import "./layout/_auth.css";
+@import "./layout/_navbar.css";
+
+@import "tailwindcss/utilities";
+@import "./base/_utilities.css";

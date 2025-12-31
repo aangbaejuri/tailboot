@@ -1,0 +1,207 @@
+@keyframes alert-in {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px) scale(0.95);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.alert {
+    position: relative;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.9375rem;
+    opacity: 1;
+    transition: all 0.3s ease-in-out;
+    transform: translateY(0) scale(1);
+    transform-origin: top center;
+    overflow: hidden;
+    animation: alert-in 0.3s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.alert.alert-out {
+    opacity: 0;
+    height: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    border: 0 !important;
+    pointer-events: none;
+    transform: translateY(-20px) scale(0.95);
+}
+
+.alert-heading {
+    color: inherit;
+}
+
+.alert-link {
+    font-weight: 600;
+}
+
+.alert-primary {
+    background-color: var(--primary-5);
+    border-color: var(--primary-20);
+    color: var(--primary);
+}
+
+.alert-secondary {
+    background-color: var(--bg-hover);
+    border-color: var(--border);
+    color: var(--text-secondary);
+}
+
+.alert-success {
+    background-color: var(--success-5);
+    border-color: var(--success-20);
+    color: var(--success);
+}
+
+.alert-danger {
+    background-color: var(--error-5);
+    border-color: var(--error-20);
+    color: var(--error);
+}
+
+.alert-warning {
+    background-color: var(--warning-5);
+    border-color: var(--warning-20);
+    color: var(--warning);
+}
+
+.alert-info {
+    background-color: var(--info-5);
+    border-color: var(--info-20);
+    color: var(--info);
+}
+
+.alert-light {
+    background-color: var(--bg-card);
+    border-color: var(--border);
+    color: var(--text-primary);
+}
+
+.alert-dark {
+    background-color: #e5e7eb;
+    border-color: #d1d5db;
+    color: #1f2937;
+}
+
+html.dark .alert-light {
+    background-color: var(--bg-panel);
+}
+
+html.dark .alert-dark {
+    background-color: var(--bg-panel);
+    border-color: var(--border);
+    color: var(--text-primary);
+}
+
+.alert-icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    margin-top: 0;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+html.dark .alert-icon {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.alert:has(.alert-title) .alert-icon {
+    margin-top: 0;
+}
+
+.alert-icon svg {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.alert-content {
+    flex-grow: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.alert-title {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.alert-text {
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
+.alert-dismissible {
+    padding-right: 3.5rem;
+}
+
+.alert-dismissible .alert-close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    padding: 0;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    border-radius: var(--radius-sm);
+    opacity: 0.5;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1rem;
+    height: 1rem;
+    transition: background-color 0.2s, opacity 0.2s, color 0.2s;
+    z-index: 20;
+}
+
+.alert-dismissible .alert-close:hover {
+    opacity: 1;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.alert-dismissible .alert-close svg {
+    pointer-events: none;
+    width: 1rem;
+    height: 1rem;
+    stroke-width: 2;
+}
+
+.alert-inline {
+    padding: 0.5rem 1rem;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.alert-inline .alert-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-top: 0;
+}
+
+.alert-inline .alert-icon svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-top: 0;
+}
+
+.alert-inline .alert-text {
+    margin-bottom: 0;
+}

@@ -1,0 +1,116 @@
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    margin-bottom: 1rem;
+}
+
+.table {
+    width: 100%;
+    text-align: left;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    border-collapse: collapse;
+}
+
+.table thead {
+    background-color: var(--bg-hover);
+    color: var(--text-primary);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid var(--border);
+}
+
+.table th,
+.table td {
+    padding: 0.75rem 1rem;
+    vertical-align: middle;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid var(--border);
+    transition: background-color var(--transition-fast);
+}
+
+.table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.table tbody tr:hover {
+    background-color: var(--bg-hover);
+}
+
+.table-striped tbody tr:nth-child(odd) {
+    background-color: var(--bg-hover);
+}
+
+.table-bordered td {
+    border: 1px solid var(--border);
+}
+
+/* Tables Standardized */
+.table {
+    width: 100%;
+    margin-bottom: 1rem;
+    vertical-align: top;
+    border-color: var(--border);
+    color: var(--text-primary);
+}
+
+.table> :not(caption)>*>* {
+    padding: 0.5rem 0.5rem;
+    background-color: transparent;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: var(--border);
+    box-shadow: inset 0 0 0 9999px transparent;
+}
+
+.table>tbody {
+    vertical-align: inherit;
+}
+
+.table>thead {
+    vertical-align: bottom;
+}
+
+/* Bordered */
+.table-bordered> :not(caption)>* {
+    border-width: 1px 0;
+}
+
+.table-bordered> :not(caption)>*>* {
+    border-width: 1px;
+}
+
+/* Striped */
+.table-striped>tbody>tr:nth-of-type(even)>* {
+    background-color: transparent;
+    color: var(--text-primary);
+    box-shadow: inset 0 0 0 9999px var(--bg-hover);
+}
+
+.table-hover>tbody>tr:hover>* {
+    box-shadow: inset 0 0 0 9999px var(--bg-hover) !important;
+    background-color: transparent !important;
+    color: var(--text-primary) !important;
+}
+
+html body .table:not(.table-hover)>tbody>tr:hover,
+html body .table:not(.table-hover)>tbody>tr:hover>* {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    color: inherit !important;
+}
+
+html body .table-striped:not(.table-hover)>tbody>tr:nth-of-type(even):hover>* {
+    box-shadow: inset 0 0 0 9999px var(--bg-hover) !important;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}

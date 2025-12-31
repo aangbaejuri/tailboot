@@ -1,0 +1,190 @@
+/* Offcanvas Component */
+/* Backdrop */
+.offcanvas-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: var(--z-modal-backdrop);
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+.offcanvas-backdrop.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Base Offcanvas */
+.offcanvas {
+    position: fixed;
+    bottom: 0;
+    z-index: var(--z-modal);
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    visibility: hidden;
+    background-color: var(--bg-panel);
+    background-clip: padding-box;
+    outline: 0;
+    box-shadow: var(--shadow-xl);
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Animations & Positioning */
+/* Start (Left) */
+.offcanvas.offcanvas-start {
+    top: 0;
+    left: 0;
+    width: 400px;
+    border-right: 1px solid var(--border);
+    transform: translateX(-100%);
+}
+
+/* End (Right) */
+.offcanvas.offcanvas-end {
+    top: 0;
+    right: 0;
+    width: 400px;
+    border-left: 1px solid var(--border);
+    transform: translateX(100%);
+}
+
+/* Top */
+.offcanvas.offcanvas-top {
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 30vh;
+    max-height: 100%;
+    border-bottom: 1px solid var(--border);
+    transform: translateY(-100%);
+}
+
+/* Bottom */
+.offcanvas.offcanvas-bottom {
+    right: 0;
+    left: 0;
+    height: 30vh;
+    max-height: 100%;
+    border-top: 1px solid var(--border);
+    transform: translateY(100%);
+}
+
+/* Show State */
+.offcanvas.show {
+    transform: none !important;
+    visibility: visible;
+}
+
+/* Header & Body */
+.offcanvas-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.offcanvas-title {
+    margin-bottom: 0;
+    line-height: 1.5;
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.offcanvas-close {
+    padding: 0.5rem;
+    margin-top: -0.5rem;
+    margin-bottom: -0.5rem;
+    margin-right: -0.5rem;
+    background-color: transparent;
+    border: 0;
+    border-radius: 0.375rem;
+    color: var(--text-secondary);
+    opacity: 0.5;
+    cursor: pointer;
+    transition: opacity 0.15s ease-in-out;
+}
+
+.offcanvas-close:hover {
+    color: var(--text-primary);
+    opacity: 1;
+    background-color: var(--bg-hover);
+}
+
+.offcanvas-body {
+    flex-grow: 1;
+    padding: 1rem 1rem;
+    overflow-y: auto;
+}
+
+/* Responsive & Sizes */
+@media (max-width: 575.98px) {
+
+    .offcanvas.offcanvas-start,
+    .offcanvas.offcanvas-end {
+        width: 100%;
+    }
+}
+
+.offcanvas.offcanvas-start.offcanvas-sm,
+.offcanvas.offcanvas-end.offcanvas-sm {
+    width: 300px;
+}
+
+.offcanvas.offcanvas-start.offcanvas-md,
+.offcanvas.offcanvas-end.offcanvas-md {
+    width: 400px;
+}
+
+/* Same as default */
+.offcanvas.offcanvas-start.offcanvas-lg,
+.offcanvas.offcanvas-end.offcanvas-lg {
+    width: 600px;
+}
+
+.offcanvas.offcanvas-start.offcanvas-xl,
+.offcanvas.offcanvas-end.offcanvas-xl {
+    width: 800px;
+}
+
+.offcanvas.offcanvas-start.offcanvas-fullscreen,
+.offcanvas.offcanvas-end.offcanvas-fullscreen {
+    width: 100vw;
+}
+
+.offcanvas.offcanvas-start,
+.offcanvas.offcanvas-end {
+    max-width: 100%;
+}
+
+/* Height Sizes (Top/Bottom) */
+.offcanvas.offcanvas-top.offcanvas-sm,
+.offcanvas.offcanvas-bottom.offcanvas-sm {
+    height: 20vh;
+}
+
+.offcanvas.offcanvas-top.offcanvas-md,
+.offcanvas.offcanvas-bottom.offcanvas-md {
+    height: 35vh;
+}
+
+.offcanvas.offcanvas-top.offcanvas-lg,
+.offcanvas.offcanvas-bottom.offcanvas-lg {
+    height: 50vh;
+}
+
+.offcanvas.offcanvas-top.offcanvas-xl,
+.offcanvas.offcanvas-bottom.offcanvas-xl {
+    height: 75vh;
+}
+
+.offcanvas.offcanvas-top.offcanvas-fullscreen,
+.offcanvas.offcanvas-bottom.offcanvas-fullscreen {
+    height: 100vh;
+}

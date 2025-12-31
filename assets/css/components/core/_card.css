@@ -1,0 +1,226 @@
+/* Card Component */
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: var(--bg-panel);
+    background-clip: border-box;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    transition: box-shadow var(--transition-normal), transform var(--transition-fast);
+}
+
+.card-body {
+    flex: 1 1 auto;
+    padding: 1.5rem;
+    color: var(--text-secondary);
+}
+
+.card-title {
+    margin-bottom: 0.5rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.card-subtitle {
+    margin-top: -0.25rem;
+    margin-bottom: 0;
+    font-size: 0.875rem;
+    color: var(--text-tertiary);
+}
+
+.card-text:last-child {
+    margin-bottom: 0;
+}
+
+.card-link+.card-link {
+    margin-left: 1.5rem;
+}
+
+.card-header {
+    padding: 1rem 1.5rem;
+    margin-bottom: 0;
+    background-color: var(--bg-hover);
+    border-bottom: 1px solid var(--border);
+    color: var(--text-primary);
+}
+
+.card-header:first-child {
+    border-radius: calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px) 0 0;
+}
+
+.card-footer {
+    padding: 1rem 1.5rem;
+    background-color: var(--bg-hover);
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.card-footer:last-child {
+    border-radius: 0 0 calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px);
+}
+
+/* Card Images */
+.card-img-top {
+    width: 100%;
+    border-top-left-radius: calc(var(--radius-lg) - 1px);
+    border-top-right-radius: calc(var(--radius-lg) - 1px);
+    object-fit: cover;
+}
+
+.card-img-bottom {
+    width: 100%;
+    border-bottom-right-radius: calc(var(--radius-lg) - 1px);
+    border-bottom-left-radius: calc(var(--radius-lg) - 1px);
+    object-fit: cover;
+}
+
+.card-img-overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 1.5rem;
+    border-radius: calc(var(--radius-lg) - 1px);
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.8));
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img-overlay .card-title,
+.card-img-overlay .card-text {
+    color: #fff;
+}
+
+/* Horizontal Card */
+.card-horizontal {
+    flex-direction: row;
+}
+
+.card-horizontal .card-img-top {
+    width: 30%;
+    border-radius: calc(var(--radius-lg) - 1px) 0 0 calc(var(--radius-lg) - 1px);
+    height: auto;
+}
+
+/* Card Group (Simple Flex) */
+.card-group {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.card-group>.card {
+    flex: 1 0 0%;
+    margin-bottom: 0;
+}
+
+.card-group>.card+.card {
+    margin-left: 0;
+    border-left: 0;
+}
+
+.card-group>.card:not(:last-child) {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.card-group>.card:not(:first-child) {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+/* Utilities */
+.card.h-100 {
+    height: 100%;
+}
+
+.card-clickable {
+    cursor: pointer;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.card-clickable:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Background Variants */
+.card-primary {
+    background-color: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+}
+
+.card-secondary {
+    background-color: var(--text-secondary);
+    color: #fff;
+    border-color: var(--text-secondary);
+}
+
+.card-success {
+    background-color: var(--success);
+    color: #fff;
+    border-color: var(--success);
+}
+
+.card-danger {
+    background-color: var(--error);
+    color: #fff;
+    border-color: var(--error);
+}
+
+.card-warning {
+    background-color: var(--warning);
+    color: #fff;
+    border-color: var(--warning);
+}
+
+.card-info {
+    background-color: var(--info);
+    color: #fff;
+    border-color: var(--info);
+}
+
+.card-dark {
+    background-color: #1f2937;
+    color: #fff;
+    border-color: #1f2937;
+}
+
+.card-primary .card-header,
+.card-secondary .card-header,
+.card-success .card-header,
+.card-danger .card-header,
+.card-warning .card-header,
+.card-info .card-header,
+.card-dark .card-header {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-bottom-color: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+.card-primary .card-title,
+.card-secondary .card-title,
+.card-success .card-title,
+.card-danger .card-title,
+.card-warning .card-title,
+.card-info .card-title,
+.card-dark .card-title {
+    color: #fff;
+}
+
+.card-primary .card-text,
+.card-secondary .card-text,
+.card-success .card-text,
+.card-danger .card-text,
+.card-warning .card-text,
+.card-info .card-text,
+.card-dark .card-text {
+    color: rgba(255, 255, 255, 0.9);
+}

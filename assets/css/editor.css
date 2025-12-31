@@ -1,0 +1,258 @@
+.editor-container {
+    width: 21cm;
+    max-width: 100%;
+    padding: 2.54cm;
+    font-family: 'Times New Roman', serif;
+    font-size: 12pt;
+    line-height: 1.5;
+    box-sizing: border-box;
+    background-color: white;
+    color: black !important;
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1.5cm;
+    overflow: visible;
+    position: relative;
+}
+
+@media (max-width: 1024px) {
+    .editor-container {
+        width: 100%;
+        padding: 1.5cm 1cm;
+    }
+}
+
+.editor-container * {
+    max-width: 100%;
+    word-wrap: break-word;
+}
+
+.dark .editor-container {
+    background-color: white;
+    color: black !important;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.editor-container h1 {
+    font-size: 16pt;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 1.5em;
+    margin-top: 0;
+    color: black;
+}
+
+.editor-container h2 {
+    font-size: 14pt;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 1.5em;
+    margin-bottom: 1em;
+    color: black;
+}
+
+.editor-container h3 {
+    font-size: 12pt;
+    font-weight: bold;
+    text-align: left;
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+    color: black;
+}
+
+.editor-container p {
+    margin-bottom: 1em;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.editor-container ol,
+.editor-container ul {
+    margin-bottom: 1em;
+    margin-top: 0.5em;
+    padding-left: 2em;
+    list-style-position: outside;
+}
+
+.editor-container ol {
+    list-style-type: decimal;
+}
+
+.editor-container ul {
+    list-style-type: disc;
+}
+
+.editor-container ol li,
+.editor-container ul li {
+    margin-bottom: 0.5em;
+    line-height: 1.5;
+    text-align: justify;
+    display: list-item;
+}
+
+.editor-container strong {
+    font-weight: bold;
+}
+
+.editor-container em {
+    font-style: italic;
+}
+
+.editor-container code {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #f5f5f5;
+    padding: 0.2em 0.4em;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+.editor-container pre {
+    background-color: #f5f5f5;
+    padding: 1em;
+    border-radius: 4px;
+    margin-bottom: 1em;
+    overflow-x: auto;
+    border: 1px solid #e0e0e0;
+}
+
+.editor-container pre code {
+    background-color: transparent;
+    padding: 0;
+    font-size: 0.85em;
+    line-height: 1.4;
+}
+
+@media print {
+    .editor-container {
+        padding: 0 !important;
+        margin: 0 !important;
+        background: none !important;
+        width: 100% !important;
+        min-height: auto !important;
+        box-shadow: none !important;
+    }
+}
+
+.toolbar-btn {
+    height: 2rem;
+    width: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #374151;
+    border: 0.5px solid transparent;
+    border-radius: 0.25rem;
+    background-color: transparent;
+    transition: background-color 0.1s ease, border-color 0.1s ease, color 0.1s ease;
+}
+
+.toolbar-btn:hover {
+    background-color: #f3f4f6;
+    border-color: #e5e7eb;
+}
+
+.toolbar-btn.active {
+    background-color: #e5e7eb;
+    color: #000;
+    border-color: #d1d5db;
+}
+
+.dark .toolbar-btn {
+    color: #cbd5e1;
+}
+
+.dark .toolbar-btn:hover {
+    background-color: #1e293b;
+    border-color: #334155;
+}
+
+.dark .toolbar-btn.active {
+    background-color: #334155;
+    color: #fff;
+    border-color: #475569;
+}
+
+.toolbar-select {
+    height: 2rem;
+    font-size: 0.8125rem;
+    border: 0.5px solid #e5e7eb;
+    border-radius: 0.25rem;
+    background-color: white;
+    color: #374151;
+    padding-left: 0.5rem;
+    padding-right: 1.5rem;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236b7280'%3e%3cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3e%3c/svg%3e");
+    background-position: right 0.25rem center;
+    background-repeat: no-repeat;
+    background-size: 1rem 1rem;
+    cursor: pointer;
+}
+
+.toolbar-select:hover {
+    border-color: #d1d5db;
+}
+
+.toolbar-select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 1px #2563eb;
+}
+
+.dark .toolbar-select {
+    background-color: #0f172a;
+    border-color: #334155;
+    color: #cbd5e1;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23cbd5e1'%3e%3cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3e%3c/svg%3e");
+}
+
+.dark .toolbar-select:hover {
+    border-color: #475569;
+}
+
+.toolbar-group {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding-right: 0.5rem;
+    border-right: 1px solid #e5e7eb;
+}
+
+.dark .toolbar-group {
+    border-color: #1e293b;
+}
+
+.toolbar-group:last-child {
+    border-right: none;
+    margin-right: 0;
+    padding-right: 0;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.input-clean {
+    border: 0.5px solid #e5e7eb;
+    border-radius: 0.375rem;
+    padding: 0.5rem;
+    font-size: 0.875rem;
+    background-color: white;
+    color: #1f2937;
+    width: 100%;
+}
+
+.dark .input-clean {
+    border-color: #334155;
+    background-color: #0f172a;
+    color: white;
+}

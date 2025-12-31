@@ -1,0 +1,132 @@
+.carousel {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 0.5rem;
+}
+
+.carousel-inner {
+    display: flex;
+    transition: transform 0.3s ease;
+}
+
+.carousel-item {
+    min-width: 100%;
+    flex-shrink: 0;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.carousel-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-color: var(--border);
+    border-radius: 50%;
+    color: #0f172a;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    z-index: 10;
+}
+
+.carousel-control:hover {
+    background-color: #ffffff;
+    border-color: #0f172a;
+}
+
+html.dark .carousel-control {
+    background-color: rgba(15, 23, 42, 0.9);
+    border-color: #1e293b;
+    color: #f8fafc;
+}
+
+html.dark .carousel-control:hover {
+    background-color: #0f172a;
+    border-color: #f8fafc;
+}
+
+.carousel-control-prev {
+    left: 0.75rem;
+}
+
+.carousel-control-next {
+    right: 0.75rem;
+}
+
+.carousel-indicators {
+    position: absolute;
+    bottom: 0.75rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 0.5rem;
+    z-index: 10;
+}
+
+.carousel-indicator {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    padding: 0;
+}
+
+.carousel-indicator:hover {
+    background-color: rgba(255, 255, 255, 0.75);
+}
+
+.carousel-indicator.active {
+    background-color: #ffffff;
+    width: 1.5rem;
+    border-radius: 9999px;
+}
+
+html.dark .carousel-indicator {
+    background-color: rgba(15, 23, 42, 0.5);
+}
+
+html.dark .carousel-indicator:hover {
+    background-color: rgba(15, 23, 42, 0.75);
+}
+
+html.dark .carousel-indicator.active {
+    background-color: #f8fafc;
+}
+
+.carousel-caption {
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0.75rem 1.5rem;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    border-radius: 0.5rem;
+    text-align: center;
+    z-index: 10;
+}
+
+.carousel-caption h5 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.carousel-caption p {
+    font-size: 0.875rem;
+    margin: 0;
+    opacity: 0.9;
+}

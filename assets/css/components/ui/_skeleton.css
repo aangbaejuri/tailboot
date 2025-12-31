@@ -1,0 +1,33 @@
+.skeleton {
+    background-color: var(--bg-hover);
+    border-radius: var(--radius-sm);
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.skeleton-avatar {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+}
+
+.skeleton-text {
+    height: 0.75rem;
+    width: 100%;
+    border-radius: var(--radius-full);
+}
+
+.skeleton-text:last-child {
+    width: 80%;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: .5;
+    }
+}

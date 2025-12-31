@@ -1,0 +1,203 @@
+.wrapper {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+aside {
+    width: var(--sidebar-width);
+    border-right: 1px solid var(--border);
+    transition: width var(--transition-medium), background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, color 0.2s ease-in-out;
+    z-index: var(--z-sticky);
+    background-color: var(--bg-panel);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    flex-shrink: 0;
+    transform: translateZ(0);
+}
+
+.sidebar-header {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1.5rem;
+    overflow: hidden;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--border);
+}
+
+aside.collapsed {
+    width: var(--sidebar-collapsed-width);
+}
+
+aside.collapsed .sidebar-header {
+    padding: 0;
+    justify-content: center;
+}
+
+aside.collapsed .logo-text,
+aside.collapsed .sidebar-label,
+aside.collapsed .badge,
+aside.collapsed .nav-section-title,
+aside.collapsed .mobile-close-btn {
+    display: none;
+    opacity: 0;
+}
+
+aside.collapsed .sidebar-link {
+    justify-content: center;
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.nav-section-title {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding: 0 1rem;
+    white-space: nowrap;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    color: var(--text-disabled);
+    text-transform: uppercase;
+}
+
+main {
+    flex: 1;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    position: relative;
+    width: 100%;
+}
+
+.app-main {
+    background-color: var(--bg-main);
+}
+
+.app-panel {
+    background-color: var(--bg-panel);
+}
+
+.mobile-close-btn {
+    display: none;
+}
+
+#sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 40;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+#sidebar-overlay.active {
+    display: block;
+    opacity: 1;
+}
+
+@media (max-width: 1024px) {
+    aside {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        transform: translateX(-100%);
+        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: none;
+    }
+
+    aside.mobile-open {
+        transform: translateX(0);
+        box-shadow: 4px 0 24px rgba(0, 0, 0, 0.15);
+    }
+
+    aside.collapsed {
+        width: var(--sidebar-width);
+    }
+
+    .mobile-close-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    main {
+        width: 100%;
+        margin-left: 0 !important;
+    }
+
+    .wrapper {
+        flex-direction: column;
+    }
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-md);
+    white-space: nowrap;
+    overflow: hidden;
+    margin-bottom: 4px;
+    color: var(--text-secondary);
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.sidebar-link:hover {
+    background-color: var(--bg-hover);
+    color: var(--text-primary);
+}
+
+.sidebar-link.active {
+    background-color: var(--primary-5);
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.bordered-card {
+    border: 1px solid var(--border);
+    background-color: var(--bg-panel);
+}
+
+html.dark .bordered-card {
+    border: 1px solid var(--border);
+    background-color: var(--bg-panel);
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+    height: 2px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--text-disabled);
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+    background: var(--border);
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+    background: var(--bg-level-4);
+}
+
+.content-wrapper {
+    transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}

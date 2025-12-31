@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap');
+
+:root {
+    --sidebar-width: 280px;
+    --sidebar-collapsed-width: 80px;
+    
+    --body-font-size: 1rem;
+    --body-line-height: 1.5;
+
+    --text-primary: rgba(0, 0, 0, 0.87);
+    --text-secondary: rgba(0, 0, 0, 0.60);
+    --text-disabled: rgba(0, 0, 0, 0.38);
+
+    --bg-main: #F7F7F3;
+    --bg-panel: #FFFFFF;
+    --bg-hover: rgba(0, 0, 0, 0.04);
+    --border: #E0E0E0;
+
+    --primary: #2E7DF6;
+    --primary-hover: #1E6DE6;
+    --primary-20: rgba(46, 125, 246, 0.20);
+    --primary-5: rgba(46, 125, 246, 0.05);
+
+    --success: #46C277;
+    --success-hover: #36B267;
+    --success-20: rgba(70, 194, 119, 0.20);
+    --success-5: rgba(70, 194, 119, 0.05);
+
+    --error: #ED3241;
+    --error-hover: #DD2231;
+    --error-20: rgba(237, 50, 65, 0.20);
+    --error-5: rgba(237, 50, 65, 0.05);
+
+    --warning: #F5B800;
+    --warning-hover: #E5A800;
+    --warning-20: rgba(245, 184, 0, 0.20);
+    --warning-5: rgba(245, 184, 0, 0.05);
+
+    --info: #46C2C7;
+    --info-hover: #36B2B7;
+    --info-20: rgba(70, 194, 199, 0.20);
+    --info-5: rgba(70, 194, 199, 0.05);
+
+    --secondary: rgba(0, 0, 0, 0.60);
+    --secondary-hover: rgba(0, 0, 0, 0.70);
+
+    --highlight-bk: #FF5A5F;
+    --highlight-ck: #C2FF5A;
+    --highlight-sk: #FFD15A;
+
+    --z-dropdown: 1000;
+    --z-sticky: 1020;
+    --z-fixed: 1030;
+    --z-modal-backdrop: 1040;
+    --z-modal: 1050;
+    --z-popover: 1060;
+    --z-tooltip: 1070;
+    --z-toast: 1080;
+
+    --radius-sm: 0.25rem;
+    --radius-md: 0.375rem;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --radius-full: 9999px;
+
+    --transition-fast: 0.15s ease-in-out;
+    --transition-normal: 0.25s ease-in-out;
+    --transition-medium: 0.35s ease-in-out;
+    --transition-slow: 0.4s ease-in-out;
+}
+
+html.dark {
+    --text-primary: rgba(255, 255, 255, 0.87);
+    --text-secondary: rgba(255, 255, 255, 0.60);
+    --text-disabled: rgba(255, 255, 255, 0.38);
+
+    --bg-main: #0D0D0D;
+    --bg-panel: #1A1A1A;
+    --bg-hover: rgba(255, 255, 255, 0.08);
+    --border: #333333;
+
+    --bg-level-0: #0D0D0D;
+    --bg-level-1: #1A1A1A;
+    --bg-level-2: #262626;
+    --bg-level-3: #333333;
+    --bg-level-4: #404040;
+    --bg-level-5: #4D4D4D;
+
+    --primary-30: rgba(46, 125, 246, 0.30);
+    --primary-14: rgba(46, 125, 246, 0.14);
+
+    --success-30: rgba(70, 194, 119, 0.30);
+    --success-14: rgba(70, 194, 119, 0.14);
+
+    --error-30: rgba(237, 50, 65, 0.30);
+    --error-14: rgba(237, 50, 65, 0.14);
+
+    --warning-30: rgba(245, 184, 0, 0.30);
+    --warning-14: rgba(245, 184, 0, 0.14);
+
+    --info-30: rgba(70, 194, 199, 0.30);
+    --info-14: rgba(70, 194, 199, 0.14);
+}

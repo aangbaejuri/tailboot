@@ -1,0 +1,54 @@
+{
+  "name": "tailboot",
+  "version": "1.0.0",
+  "description": "Bootstrap 5 API dengan Tailwind CSS engine - Framework CSS hybrid yang memudahkan migrasi dari Bootstrap ke Tailwind",
+  "type": "module",
+  "main": "dist/tailboot.js",
+  "style": "dist/tailboot.css",
+  "files": [
+    "dist",
+    "assets"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:css && npm run build:js",
+    "build:css": "tailwindcss -i ./assets/css/app.css -o ./dist/tailboot.css --minify",
+    "build:css:dev": "tailwindcss -i ./assets/css/app.css -o ./dist/tailboot.css",
+    "build:js": "vite build",
+    "watch": "concurrently \"npm run watch:css\" \"npm run watch:js\"",
+    "watch:css": "tailwindcss -i ./assets/css/app.css -o ./dist/tailboot.css --watch",
+    "watch:js": "vite build --watch"
+  },
+  "keywords": [
+    "css",
+    "framework",
+    "tailwind",
+    "bootstrap",
+    "ui",
+    "components",
+    "responsive",
+    "hybrid"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "autoprefixer": "^10.4.16",
+    "concurrently": "^8.2.2",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.4.0",
+    "terser": "^5.44.1",
+    "vite": "^5.0.10"
+  },
+  "dependencies": {
+    "@iconify/iconify": "^3.1.1",
+    "lucide": "^0.463.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aangbaejuri/tailboot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aangbaejuri/tailboot/issues"
+  },
+  "homepage": "https://github.com/aangbaejuri/tailboot#readme"
+}
