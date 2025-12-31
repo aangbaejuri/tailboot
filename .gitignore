@@ -4,7 +4,7 @@ package-lock.json
 yarn.lock
 pnpm-lock.yaml
 
-# Build output (dist/ harus di-commit untuk CDN)
+# Build output
 
 # Development
 .env
